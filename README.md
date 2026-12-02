@@ -12,26 +12,27 @@
 ## HackerRank Profile
 [View My HackerRank Profile](https://www.hackerrank.com/profile/mvaishnavi943)
 
-## Accepted Submissions
+# Accepted Submissions
 
-### 1. Diagonal Difference
-![Accepted](accepted.png)
+## 1. Diagonal Difference
+![Accepted](Diagonal-Difference/accepted.png)
 
-### 2. Dynamic Array
-![Accepted](accepted-2.png)
+## 2. Dynamic Array
+![Accepted](Dynamic-Array/accepted-2.png)
 
-### 3. Time Conversion
-![Accepted](accepted-3.png)
+## 3. Time Conversion
+![Accepted](Time-Conversion/accepted-3.png)
 
-### 4. Compare the Triplets
-![Accepted](accepted-4.png)
+## 4. Compare the Triplets
+![Accepted](Compare-the-Triplets/accepted-4.png)
 
-### 5. Sparse Arrays
-![Accepted](accepted-5.png)
+## 5. Sparse Arrays
+![Accepted](Sparse-Arrays/accepted-5.png)
 
 ## HackerRank Badges
-![My HackerRank Badges](badge-1.png)
-badge-2.png
+![HackerRank Badge 1](badge-1.png)
+
+![HackerRank Badge 2](badge-2.png)
 
 ## Time and Space Complexity
 
@@ -44,6 +45,4 @@ badge-2.png
 | Sparse Arrays | O(N × Q) | O(Q) |
 
 ## Conclusion
-This activity improved my problem-solving,
-C programming, data structures and algorithm
-analysis skills.
+This activity improved my problem-solving, C programming, data structures and algorithm analysis skills.
