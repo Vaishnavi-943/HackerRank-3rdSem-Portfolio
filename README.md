@@ -1,33 +1,71 @@
-# Diagonal Difference
 
-**Platform:** HackerRank  
-**Language:** C  
-**Topic:** 2D Arrays / Matrices  
-**Difficulty:** Easy
+# HackerRank 3rd Semester Portfolio
 
-## Problem Description
-Calculate the absolute difference between the sums of the primary and secondary diagonals of a square matrix.
+## Student Details
 
-## Approach
-1. Initialize two variables: primary and secondary.
-2. Traverse the matrix using a loop.
-3. Add `arr[i][i]` to the primary diagonal sum.
-4. Add `arr[i][n-1-i]` to the secondary diagonal sum.
-5. Return the absolute difference between both sums.
+- **Name:** Vaishnavi Muddgond
+- **SRN:** R25EF299
+- **Programme:** B.Tech
+- **Branch:** Computer Science and Engineering (CSE)
+- **Section:** F
+- **Year/Semester:** 2nd Year – 3rd Semester
+- **University:** REVA University
+- **Course:** Portfolio Building
+- **Programming Language:** C
 
-## Complexity Analysis
-- **Time Complexity:** O(N)
-- **Auxiliary Space Complexity:** O(1)
+## About the Project
 
-## Sample Input
-```text
-3
-11 2 4
-4 5 6
-10 8 -12
-```
+This repository contains five HackerRank algorithmic problem solutions completed as part of Activity 8.
 
-## Sample Output
-```text
-15
-```
+The main objective is to improve problem-solving skills, understand algorithms and data structures, analyze time and space complexity, and maintain a coding portfolio on GitHub.
+
+## Problems Solved
+
+| No. | Problem Name | Time Complexity | Space Complexity |
+|---|---|---|---|
+| 1 | Diagonal Difference | O(N) | O(1) |
+| 2 | Dynamic Array | O(N + Q) target | O(N + Q) |
+| 3 | Time Conversion | O(1) | O(1) |
+| 4 | Compare the Triplets | O(1) | O(1) |
+| 5 | Sparse Arrays | O(N × Q) | O(Q) |
+
+## Folder Structure
+
+- Diagonal-Difference
+- Dynamic-Array
+- Time-Conversion
+- Compare-the-Triplets
+- Sparse-Arrays
+
+Each problem folder contains:
+- solution.c
+- README.md
+- accepted.png
+
+## HackerRank Profile
+
+**Profile Link:** [Add your HackerRank profile URL here]
+
+## HackerRank Badges
+
+Screenshots of earned HackerRank badges are included below.
+
+![HackerRank Badges](badges.png)
+
+## Accepted Submissions
+
+Screenshots of accepted submissions are available in their respective problem folders.
+
+## Learning Outcomes
+
+1. Improved C programming skills.
+2. Understood arrays and strings.
+3. Practised dynamic memory allocation.
+4. Learned basic algorithmic problem-solving.
+5. Understood time and space complexity.
+6. Improved coding and debugging skills.
+7. Learned to maintain a GitHub portfolio.
+
+## Conclusion
+
+This activity helped me improve my programming knowledge and logical thinking. I practised five HackerRank problems using C and learned how to write efficient solutions, analyze complexity, and maintain my work in a GitHub repository.
