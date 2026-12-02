@@ -44,7 +44,7 @@ Each problem folder contains:
 
 ## HackerRank Profile
 
-**Profile Link:** [Add your HackerRank profile URL here]
+**Profile Link:** https://www.hackerrank.com/profile/mvaishnavi943
 
 ## HackerRank Badges
 
